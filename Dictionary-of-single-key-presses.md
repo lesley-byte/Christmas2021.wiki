@@ -81,11 +81,13 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 
 # The Weird stuff:
 
-|Key|code| |Key|code| |Key|code| |Key|code|
-|---|----|-|---|----|-|---|----|-|---|----|
-|enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| |backspace|Keycode.BACKSPACE|
+|Key|code| |Key|code| |Key|code| 
+|---|----|-|---|----|-|---|----|
+|enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| 
+|backspace|Keycode.BACKSPACE| |tab| Keycode.TAB| |spacebar| Keycode.SPACEBAR|
+|space | Keycode.SPACE| |minus | Keycode.MINUS| |equals| Keycode.EQUALS|
 
- 'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
+ 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
  'DELETE', 'END', 'PAGE_DOWN', 'RIGHT_ARROW', 'LEFT_ARROW', 'DOWN_ARROW', 'UP_ARROW',
