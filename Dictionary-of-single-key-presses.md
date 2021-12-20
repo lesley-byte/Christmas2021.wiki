@@ -86,9 +86,11 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| 
 |backspace|Keycode.BACKSPACE| |tab| Keycode.TAB| |spacebar| Keycode.SPACEBAR|
 |space | Keycode.SPACE| |minus | Keycode.MINUS| |equals| Keycode.EQUALS|
+|left bracket| Keycode.LEFT_BRACKET| |right bracket| Keycode.RIGHT_BRACKET| |backslash| Keycode.BACKSLASH|
+|pound| Keycode.POUND| |semicolon| Keycode.SEMICOLON| |QUOTE| Keycode.QUOTE|
 
- 'SPACE', 'MINUS', 'EQUALS',
- 'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
+ 
+  'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
  'DELETE', 'END', 'PAGE_DOWN', 'RIGHT_ARROW', 'LEFT_ARROW', 'DOWN_ARROW', 'UP_ARROW',
  'KEYPAD_NUMLOCK', 'KEYPAD_FORWARD_SLASH', 'KEYPAD_ASTERISK', 'KEYPAD_MINUS', 'KEYPAD_PLUS',
