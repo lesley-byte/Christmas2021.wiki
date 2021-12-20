@@ -1,13 +1,50 @@
 Sometimes it's important to press a single specific key.  For example the tab button, you can't just type the word 'tab' and get that key press.  Here is a dictionary of keypresses to use:
+
+# Letters:
+
 |letter| code     |
 |------|----------|
-|a     | keycode.A|
-|b     | keycode.B|
-|c     | keycode.C|
+|a     | Keycode.A|
+|b     | Keycode.B|
+|c     | Keycode.C|
+|d     | Keycode.D|
+|e     | Keycode.E|
+|f     | Keycode.F|
+|g     | Keycode.G|
+|h     | Keycode.H|
+|i     | Keycode.I|
+|j     | Keycode.J|
+|k     | Keycode.K|
+|l     | Keycode.L|
+|m     | Keycode.M|
+|n     | Keycode.N|
+|o     | Keycode.O|
+|p     | Keycode.P|
+|q     | Keycode.Q|
+|r     | Keycode.R|
+|s     | Keycode.S|
+|t     | Keycode.T|
+|u     | Keycode.U|
+|v     | Keycode.V|
+|w     | Keycode.W|
+|x     | Keycode.X|
+|y     | Keycode.Y|
+|z     | Keycode.Z|
 
- ['__class__', '__module__', '__name__', '__qualname__', '__bases__', '__dict__', 'C', 'M', 'A',
- 'B', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V',
- 'W', 'X', 'Y', 'Z', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE',
+# Numbers:
+|number| code     |
+|0     | Keycode.ZERO |
+|1     | Keycode.ONE  |
+|2     | Keycode.TWO  |
+|3     | Keycode.THREE|
+|4     | Keycode.FOUR |
+|5     | Keycode.FIVE |
+|6     | Keycode.SIX  |
+|7     | Keycode.SEVEN|
+|8     | Keycode.EIGHT|
+|9     | Keycode.NINE |
+
+'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE',
  'ZERO', 'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8',
