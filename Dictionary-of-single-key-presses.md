@@ -35,16 +35,16 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 
 |number| code         | |keypad number| code|
 |------|--------------|--|-------------|-----|
-|0     | Keycode.ZERO ||0            |Keycode.KEYPAD_ZERO|
-|1     | Keycode.ONE  ||1            |Keycode.KEYPAD_ONE |
-|2     | Keycode.TWO  ||2            |Keycode.KEYPAD_TWO |
-|3     | Keycode.THREE||3            |Keycode.KEYPAD_THREE|
-|4     | Keycode.FOUR ||4            |Keycode.KEYPAD_FOUR|
-|5     | Keycode.FIVE ||5            |Keycode.KEYPAD_FIVE|
-|6     | Keycode.SIX  ||6            |Keycode.KEYPAD_SIX|
-|7     | Keycode.SEVEN||7            |Keycode.KEYPAD_SEVEN|
-|8     | Keycode.EIGHT||8            |Keycode.KEYPAD_EIGHT|
-|9     | Keycode.NINE ||9            |Keycode.KEYPAD_NINE|
+|0     | Keycode.ZERO ||0      |Keycode.KEYPAD_ZERO|
+|1     | Keycode.ONE  ||1      |Keycode.KEYPAD_ONE |
+|2     | Keycode.TWO  ||2      |Keycode.KEYPAD_TWO |
+|3     | Keycode.THREE||3      |Keycode.KEYPAD_THREE|
+|4     | Keycode.FOUR ||4      |Keycode.KEYPAD_FOUR|
+|5     | Keycode.FIVE ||5      |Keycode.KEYPAD_FIVE|
+|6     | Keycode.SIX  ||6      |Keycode.KEYPAD_SIX|
+|7     | Keycode.SEVEN||7      |Keycode.KEYPAD_SEVEN|
+|8     | Keycode.EIGHT||8      |Keycode.KEYPAD_EIGHT|
+|9     | Keycode.NINE ||9      |Keycode.KEYPAD_NINE|
 
 # Function Keys:
 
