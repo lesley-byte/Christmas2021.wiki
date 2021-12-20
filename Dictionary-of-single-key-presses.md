@@ -32,7 +32,9 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |z     | Keycode.Z|
 
 # Numbers:
-|number| code     |
+
+|number| code         |
+|------|--------------|
 |0     | Keycode.ZERO |
 |1     | Keycode.ONE  |
 |2     | Keycode.TWO  |
@@ -44,8 +46,7 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |8     | Keycode.EIGHT|
 |9     | Keycode.NINE |
 
-'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE',
- 'ZERO', 'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
+ 'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8',
  'F9', 'F10', 'F11', 'F12', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
