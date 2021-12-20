@@ -46,6 +46,22 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |8     | Keycode.EIGHT|
 |9     | Keycode.NINE |
 
+# Keypad Numbers:
+
+|keypad number| code|
+|-------------|-----|
+|0            |Keycode.KEYPAD_ZERO|
+|1            |Keycode.KEYPAD_ONE |
+|2            |Keycode.KEYPAD_TWO |
+|3            |Keycode.KEYPAD_THREE|
+|4            |Keycode.KEYPAD_FOUR|
+|5            |Keycode.KEYPAD_FIVE|
+|6            |Keycode.KEYPAD_SIX|
+|7            |Keycode.KEYPAD_SEVEN|
+|8            |Keycode.KEYPAD_EIGHT|
+|9            |Keycode.KEYPAD_NINE|
+
+
 # Function Keys:
 
 |key  | code |
@@ -65,13 +81,10 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 
  'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
- 'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8',
- 'F9', 'F10', 'F11', 'F12', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
+ 'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
  'DELETE', 'END', 'PAGE_DOWN', 'RIGHT_ARROW', 'LEFT_ARROW', 'DOWN_ARROW', 'UP_ARROW',
  'KEYPAD_NUMLOCK', 'KEYPAD_FORWARD_SLASH', 'KEYPAD_ASTERISK', 'KEYPAD_MINUS', 'KEYPAD_PLUS',
- 'KEYPAD_ENTER', 'KEYPAD_ONE', 'KEYPAD_TWO', 'KEYPAD_THREE', 'KEYPAD_FOUR', 'KEYPAD_FIVE',
- 'KEYPAD_SIX', 'KEYPAD_SEVEN', 'KEYPAD_EIGHT', 'KEYPAD_NINE', 'KEYPAD_ZERO', 'KEYPAD_PERIOD',
- 'KEYPAD_BACKSLASH', 'APPLICATION', 'POWER', 'KEYPAD_EQUALS', 'F13', 'F14', 'F15', 'F16', 'F17',
+ 'KEYPAD_ENTER', 'KEYPAD_PERIOD','KEYPAD_BACKSLASH', 'APPLICATION', 'POWER', 'KEYPAD_EQUALS', 'F13', 'F14', 'F15', 'F16', 'F17',
  'F18', 'F19', 'F20', 'F21', 'F22', 'F23', 'F24', 'LEFT_CONTROL', 'CONTROL', 'LEFT_SHIFT', 'SHIFT',
  'LEFT_ALT', 'ALT', 'OPTION', 'LEFT_GUI', 'GUI', 'WINDOWS', 'COMMAND', 'RIGHT_CONTROL',
  'RIGHT_SHIFT', 'RIGHT_ALT', 'RIGHT_GUI', 'modifier_bit']  
