@@ -1,9 +1,9 @@
 Sometimes it's important to press a single specific key.  For example the tab button, you can't just type the word 'tab' and get that key press.  Here is a dictionary of keypresses to use:
-
-
-|a| keycode.A|
-|b| keycode.B|
-|c| keycode.C|
+|letter| code     |
+|------|----------|
+|a     | keycode.A|
+|b     | keycode.B|
+|c     | keycode.C|
 
  ['__class__', '__module__', '__name__', '__qualname__', '__bases__', '__dict__', 'C', 'M', 'A',
  'B', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V',
