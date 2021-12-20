@@ -50,18 +50,18 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 
 |key  | code | | key| code |
 |-----|-----------|-|---|---|
-|F1   | Keycode.F1| |F13| Keycode.F13|
-|F2   | Keycode.F2| |F14| Keycode.F14|
-|F3   | Keycode.F3| |F15| Keycode.F15|
-|F4   | Keycode.F4| |F16| Keycode.F16|
-|F5   | Keycode.F5| |F17| Keycode.F17|
-|F6   | Keycode.F6| |F18| Keycode.F18|
-|F7   | Keycode.F7| |F19| Keycode.F19|
-|F8   | Keycode.F8| |F20| Keycode.F20|
-|F9   | Keycode.F9| |F21| Keycode.F21|
-|F10  | Keycode.F10| |F22| Keycode.F22|
-|F11  | Keycode.F11| |F23| Keycode.F23|
-|F12  | Keycode.F12| |F24| Keycode.F24|
+|F1 | Keycode.F1| |F13| Keycode.F13|
+|F2 | Keycode.F2| |F14| Keycode.F14|
+|F3 | Keycode.F3| |F15| Keycode.F15|
+|F4 | Keycode.F4| |F16| Keycode.F16|
+|F5 | Keycode.F5| |F17| Keycode.F17|
+|F6 | Keycode.F6| |F18| Keycode.F18|
+|F7 | Keycode.F7| |F19| Keycode.F19|
+|F8 | Keycode.F8| |F20| Keycode.F20|
+|F9 | Keycode.F9| |F21| Keycode.F21|
+|F10| Keycode.F10| |F22| Keycode.F22|
+|F11| Keycode.F11| |F23| Keycode.F23|
+|F12| Keycode.F12| |F24| Keycode.F24|
 
 # The Weird stuff:
 
