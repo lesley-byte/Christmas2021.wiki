@@ -46,6 +46,23 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |8     | Keycode.EIGHT|
 |9     | Keycode.NINE |
 
+# Function Keys:
+
+|key  | code |
+|-----|-----------|
+|F1   | Keycode.F1|
+|F2   | Keycode.F2|
+|F3   | Keycode.F3|
+|F4   | Keycode.F4|
+|F5   | Keycode.F5|
+|F6   | Keycode.F6|
+|F7   | Keycode.F7|
+|F8   | Keycode.F8|
+|F9   | Keycode.F9|
+|F10  | Keycode.F10|
+|F11  | Keycode.F11|
+|F12  | Keycode.F12|
+
  'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8',
