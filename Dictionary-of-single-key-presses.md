@@ -72,13 +72,12 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |space | Keycode.SPACE| |minus | Keycode.MINUS| |equals| Keycode.EQUALS|
 |left bracket| Keycode.LEFT_BRACKET| |right bracket| Keycode.RIGHT_BRACKET| |backslash| Keycode.BACKSLASH|
 |pound| Keycode.POUND| |semicolon| Keycode.SEMICOLON| |QUOTE| Keycode.QUOTE|
+|grave accent| Keycode.GRAVE_ACCENT||comma|Keycode.COMMA||period|Keycode.PERIOD|
 
  
-  'GRAVE_ACCENT',
- 'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
+ 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
  'DELETE', 'END', 'PAGE_DOWN', 'RIGHT_ARROW', 'LEFT_ARROW', 'DOWN_ARROW', 'UP_ARROW',
  'KEYPAD_NUMLOCK', 'KEYPAD_FORWARD_SLASH', 'KEYPAD_ASTERISK', 'KEYPAD_MINUS', 'KEYPAD_PLUS',
- 'KEYPAD_ENTER', 'KEYPAD_PERIOD','KEYPAD_BACKSLASH', 'APPLICATION', 'POWER', 'KEYPAD_EQUALS', 'F13', 'F14', 'F15', 'F16', 'F17',
- 'F18', 'F19', 'F20', 'F21', 'F22', 'F23', 'F24', 'LEFT_CONTROL', 'CONTROL', 'LEFT_SHIFT', 'SHIFT',
+ 'KEYPAD_ENTER', 'KEYPAD_PERIOD','KEYPAD_BACKSLASH', 'APPLICATION', 'POWER', 'KEYPAD_EQUALS',  'LEFT_CONTROL', 'CONTROL', 'LEFT_SHIFT', 'SHIFT',
  'LEFT_ALT', 'ALT', 'OPTION', 'LEFT_GUI', 'GUI', 'WINDOWS', 'COMMAND', 'RIGHT_CONTROL',
  'RIGHT_SHIFT', 'RIGHT_ALT', 'RIGHT_GUI', 'modifier_bit']  
