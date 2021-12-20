@@ -79,6 +79,12 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 |F11  | Keycode.F11|
 |F12  | Keycode.F12|
 
+# The Weird stuff:
+
+|Key|code| |Key|code| |Key|code| |Key|code|
+|---|----|-|---|----|-|---|----|-|---|----|
+|enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| |backspace|Keycode.BACKSPACE|
+
  'ENTER', 'RETURN', 'ESCAPE', 'BACKSPACE', 'TAB', 'SPACEBAR', 'SPACE', 'MINUS', 'EQUALS',
  'LEFT_BRACKET', 'RIGHT_BRACKET', 'BACKSLASH', 'POUND', 'SEMICOLON', 'QUOTE', 'GRAVE_ACCENT',
  'COMMA', 'PERIOD', 'FORWARD_SLASH', 'CAPS_LOCK', 'PRINT_SCREEN', 'SCROLL_LOCK', 'PAUSE', 'INSERT', 'HOME', 'PAGE_UP',
