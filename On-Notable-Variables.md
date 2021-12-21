@@ -1,5 +1,7 @@
 # On Notible variables
 
+## key_output1 through key_output10, the variables that determine what each keypress will type out:
+
 ### key_output1 
 * GP0
 ### key_output2
