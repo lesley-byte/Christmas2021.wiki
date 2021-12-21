@@ -2,34 +2,21 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 
 # Letters:
 
-|letter| code     |
-|------|----------|
-|a     | Keycode.A|
-|b     | Keycode.B|
-|c     | Keycode.C|
-|d     | Keycode.D|
-|e     | Keycode.E|
-|f     | Keycode.F|
-|g     | Keycode.G|
-|h     | Keycode.H|
-|i     | Keycode.I|
-|j     | Keycode.J|
-|k     | Keycode.K|
-|l     | Keycode.L|
-|m     | Keycode.M|
-|n     | Keycode.N|
-|o     | Keycode.O|
-|p     | Keycode.P|
-|q     | Keycode.Q|
-|r     | Keycode.R|
-|s     | Keycode.S|
-|t     | Keycode.T|
-|u     | Keycode.U|
-|v     | Keycode.V|
-|w     | Keycode.W|
-|x     | Keycode.X|
-|y     | Keycode.Y|
-|z     | Keycode.Z|
+|letter| code     ||letter|code|
+|------|----------|-|-----|----------|
+|a     | Keycode.A||n     | Keycode.N|
+|b     | Keycode.B||o     | Keycode.O|
+|c     | Keycode.C||p     | Keycode.P|
+|d     | Keycode.D||q     | Keycode.Q|
+|e     | Keycode.E||r     | Keycode.R|
+|f     | Keycode.F||s     | Keycode.S|
+|g     | Keycode.G||t     | Keycode.T|
+|h     | Keycode.H||u     | Keycode.U|
+|i     | Keycode.I||v     | Keycode.V|
+|j     | Keycode.J||w     | Keycode.W|
+|k     | Keycode.K||x     | Keycode.X|
+|l     | Keycode.L||y     | Keycode.Y|
+|m     | Keycode.M||z     | Keycode.Z|
 
 # Numbers:
 
