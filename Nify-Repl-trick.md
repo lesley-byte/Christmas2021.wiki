@@ -1,6 +1,8 @@
  If you enter the repl and type:
+````
  >>> from adafruit_hid.keycode import Keycode
  >>> print(dir(Keycode))
+````
  
  then you will get the list of possible keycodes.  This can be helpful in certain circumstances. Here is a copy of that list as of 11/2/21:
  
