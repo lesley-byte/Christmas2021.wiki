@@ -1,0 +1,1 @@
+Please be advised that there is a workaround for some but not all unsupported characters.  
