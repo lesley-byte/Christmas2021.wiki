@@ -1,5 +1,7 @@
 Sometimes it's important to press a single specific key.  For example the tab button, you can't just type the word 'tab' and get that key press.  
-* note: 'keycode' isn't the same as 'Keycode'*
+
+*note: 'keycode' isn't the same as 'Keycode'*
+
 Here is a dictionary of keypresses to use:
 
 # Letters:
