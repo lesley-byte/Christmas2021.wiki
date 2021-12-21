@@ -6,3 +6,5 @@ This is for Combos
  [ Keycode.LEFT_CONTROL, Keycode.C ] (this would make it a copy button)  Please note that in this example the order of the key presses may matter.
 
 *Note* Keycode.CONTROL is *not* Keycode.LEFT_CONTROL
+
+(Keycode.CONTROL is a more advanced feature that has not yet been added in a useful way to this code.)
