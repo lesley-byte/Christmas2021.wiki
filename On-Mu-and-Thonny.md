@@ -5,10 +5,10 @@ An IDE is an integrated development environment (IDE) is a software application 
 # For this project, Mu is probably the *best* option.  
 (Thonny often throws an edit when running the Adafruit_Hid module.)
 
-* You can download it at https://codewith.mu/en/download
+* You can download Mu at https://codewith.mu/en/download
 
 Sometimes Thonny is more helpful with certain kinds of debugging.
 * Thonny is at: https://thonny.org/
 
 ### Advanced Users:
-You can just use a text editor, like notepad, instead. This is not recommended because notepad really has no debugging features. 
+You can just use a text editor, like notepad, instead. This is not recommended because notepad really has no debugging features. However, as long as you are able to keep the correct punctuation/format/etc then you may be just fine with this option.
