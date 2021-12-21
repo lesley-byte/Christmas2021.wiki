@@ -1,4 +1,4 @@
-# 0r Oopsie Daisy! I killed it!
+# Or Oopsie Daisy! I killed it!
 
 *Don't Panic* This can most likely be fixed.
 
