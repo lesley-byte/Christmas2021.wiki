@@ -8,3 +8,7 @@ This is for Combos
 *Note* Keycode.CONTROL is *not* Keycode.LEFT_CONTROL
 
 (Keycode.CONTROL is a more advanced feature that has not yet been added in a useful way to this code.)
+
+* If you find yourself trying to enter a complex series of key presses and find that the keyboard continues to press Keycode.LEFT_CONTROL, for instance, you may want to
+ replace the Key Sequence for that Key with something that follows the pattern of:
+```` [ Keycode.LEFT_CONTROL, -Keycode.LEFT_CONTROL ] ```` (note the placement of the '-' to designate that you wish to stop pressing that key)
