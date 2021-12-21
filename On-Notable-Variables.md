@@ -3,7 +3,7 @@
 ## key_output1 through key_output10
 * The variables that determine what each keypress will type out:
 
-|Variable|Associated RPi Pico Pin|Associated RPi addresses|
+|Variable|Associated RPi Pico Pins|Associated RPi addresses|
 |--------|-----------------------|------------------------|
 |key_output1|GP0|board.GP1|
 |key_output2|GP1|board.GP2|
