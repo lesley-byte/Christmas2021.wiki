@@ -37,6 +37,20 @@ Here is a dictionary of keypresses to use:
 |8     | Keycode.EIGHT||8      |Keycode.KEYPAD_EIGHT|
 |9     | Keycode.NINE ||9      |Keycode.KEYPAD_NINE|
 
+# More Keypad Keys:
+
+|key|Code|
+|---|---|
+|KEYPAD_NUMLOCK| Keycode.KEYPAD_NUMLOCK|
+|KEYPAD_FORWARD_SLASH| Keycode.KEYPAD_FORWARD_SLASH|
+|KEYPAD_ASTERISK| Keycode.KEYPAD_ASTERISK|
+|KEYPAD_MINUS| Keycode.KEYPAD_MINUS|
+|KEYPAD_PLUS| Keycode.KEYPAD_PLUS|
+|KEYPAD_ENTER| Keycode.KEYPAD_ENTER|
+|KEYPAD_PERIOD| Keycode.KEYPAD_PERIOD|
+|KEYPAD_BACKSLASH| Keycode.KEYPAD_BACKSLASH|
+|KEYPAD_EQUALS| Keycode.KEYPAD_EQUALS|
+
 # Function Keys:
 
 |key  | code | | key| code |
@@ -69,7 +83,7 @@ Here is a dictionary of keypresses to use:
 |home|Keycode.HOME||page up|Keycode.PAGE_UP||page down|Keycode.PAGE_DOWN|
 |delete|Keycode.DELETE||end|Keycode.END||right arrow|Keycode.RIGHT_ARROW|
 |left arrow|Keycode.LEFT_ARROW||down arrow|Keycode.DOWN_ARROW||up arrow|Keycode.UP_ARROW|
-|
+
 
  'KEYPAD_NUMLOCK', 'KEYPAD_FORWARD_SLASH', 'KEYPAD_ASTERISK', 'KEYPAD_MINUS', 'KEYPAD_PLUS',
  'KEYPAD_ENTER', 'KEYPAD_PERIOD','KEYPAD_BACKSLASH', 'APPLICATION', 'POWER', 'KEYPAD_EQUALS',  'LEFT_CONTROL', 'CONTROL', 'LEFT_SHIFT', 'SHIFT',
