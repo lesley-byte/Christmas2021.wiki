@@ -68,17 +68,32 @@ Here is a dictionary of keypresses to use:
 |F11| Keycode.F11| |F23| Keycode.F23|
 |F12| Keycode.F12| |F24| Keycode.F24|
 
+# MISC CHARACTERS (punctuation, math operands, symbols):
+
+|key|code|
+|---|----|
+|backslash|Keycode.BACKSLASH|
+|comma|Keycode.COMMA|
+|equals|Keycode.EQUALS|
+|forward slash|Keycode.FORWARD_SLASH|
+|grave accent|Keycode.GRAVE_ACCENT|
+|left bracket|Keycode.LEFT_BRACKET|
+|minus|Keycode.MINUS|
+|period|Keycode.PERIOD|
+|pound|Keycode.POUND|
+|quote|Keycode.QUOTE|
+|right bracket|Keycode.RIGHT_BRACKET|
+|semicolon|Keycode.SEMICOLON|
+|
+
 # The Weird stuff:
 
 |Key|code| |Key|code| |Key|code| 
 |---|----|-|---|----|-|---|----|
 |enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| 
 |backspace|Keycode.BACKSPACE| |tab| Keycode.TAB| |spacebar| Keycode.SPACEBAR|
-|space | Keycode.SPACE| |minus | Keycode.MINUS| |equals| Keycode.EQUALS|
-|left bracket| Keycode.LEFT_BRACKET| |right bracket| Keycode.RIGHT_BRACKET| |backslash| Keycode.BACKSLASH|
-|pound| Keycode.POUND| |semicolon| Keycode.SEMICOLON| |QUOTE| Keycode.QUOTE|
-|grave accent| Keycode.GRAVE_ACCENT||comma|Keycode.COMMA||period|Keycode.PERIOD|
-|forward slash| Keycode.FORWARD_SLASH||caps lock|Keycode.CAPS_LOCK||print screen|Keycode.PRINT_SCREEN|
+|space | Keycode.SPACE| | | | |equals| Keycode.EQUALS|
+| | | |caps lock|Keycode.CAPS_LOCK||print screen|Keycode.PRINT_SCREEN|
 |scroll lock|Keycode.SCROLL_LOCK||pause|Keylock.PAUSE||insert|Keycode.INSERT|
 |home|Keycode.HOME||page up|Keycode.PAGE_UP||page down|Keycode.PAGE_DOWN|
 |delete|Keycode.DELETE||end|Keycode.END||right arrow|Keycode.RIGHT_ARROW|
