@@ -9,3 +9,6 @@ An IDE is an integrated development environment (IDE) is a software application 
 
 Sometimes Thonny is more helpful with certain kinds of debugging.
 * Thonny is at: https://thonny.org/
+
+### Advanced Users:
+You can just use a text editor, like notepad, instead. This is not recommended because notepad really has no debugging features. 
