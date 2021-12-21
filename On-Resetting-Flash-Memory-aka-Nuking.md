@@ -8,3 +8,9 @@
 
 The UF2 file can be downloaded from:  https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#software-development
 
+After resetting the flash memory, you can have your keyboard back by performing the following steps:
+1. Downloading and Flashing the latest circuitpython UF2 file to it
+2. Downloading the CircuitPython Libraries to your computer
+3. Dragging the Adafruit Hid library from the CircuitPython library to the 'lib' folder on the Circuitpy drive
+4. Copy code.py on this github to the code.py file on the Circuitpy drive
+5. Save and alter
