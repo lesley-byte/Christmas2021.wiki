@@ -131,21 +131,8 @@ Here is a dictionary of keypresses to use:
 |up arrow|Keycode.UP_ARROW|
 |windows|Keycode.WINDOWS|
 
-# The Weird stuff:
-
-|Key|code| |Key|code| |Key|code| 
-|---|----|-|---|----|-|---|----|
-|enter| Keycode.ENTER| |return| Keycode.RETURN| |escape| Keycode.ESCAPE| 
-|backspace|Keycode.BACKSPACE| |tab| Keycode.TAB| |spacebar| Keycode.SPACEBAR|
-|space | Keycode.SPACE| | | | |equals| Keycode.EQUALS|
-| | | |caps lock|Keycode.CAPS_LOCK||print screen|Keycode.PRINT_SCREEN|
-|scroll lock|Keycode.SCROLL_LOCK||pause|Keylock.PAUSE||insert|Keycode.INSERT|
-|home|Keycode.HOME||page up|Keycode.PAGE_UP||page down|Keycode.PAGE_DOWN|
-|delete|Keycode.DELETE||end|Keycode.END||right arrow|Keycode.RIGHT_ARROW|
-|left arrow|Keycode.LEFT_ARROW||down arrow|Keycode.DOWN_ARROW||up arrow|Keycode.UP_ARROW|
-|APPLICATION|Keycode.APPLICATION| |POWER|Keycode.POWER| |LEFT_CONTROL|Keycode.LEFT_CONTROL| 
-|CONTROL|Keycode.CONTROL| |LEFT_SHIFT|Keycode.LEFT_SHIFT| |SHIFT|Keycode.SHIFT|
-|LEFT_ALT|Keycode.LEFT_ALT| |ALT|Keycode.ALT| |OPTION|Keycode.OPTION|
-|LEFT_GUI|Keycode.LEFT_GUI| |GUI|Keycode.GUI| |WINDOWS|Keycode.WINDOWS|
-|COMMAND|Keycode.COMMAND| |RIGHT_CONTROL|Keycode.RIGHT_CONTROL| |RIGHT_SHIFT|Keycode.RIGHT_SHIFT|
-|RIGHT_ALT|Keycode.RIGHT_ALT| |RIGHT_GUI|Keycode.RIGHT_GUI| | | | 
+# Unknown Utility
+|key|code|
+|---|----|
+|application|Keycode.APPLICATION|
+|option|Keycode.OPTION|
