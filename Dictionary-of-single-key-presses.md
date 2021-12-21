@@ -84,7 +84,27 @@ Here is a dictionary of keypresses to use:
 |quote|Keycode.QUOTE|
 |right bracket|Keycode.RIGHT_BRACKET|
 |semicolon|Keycode.SEMICOLON|
-|
+
+# Modifier keys
+
+|key|code|comments|
+|---|----|--------|
+|alt|Keycode.ALT|
+|caps lock|Keycode.CAPS_LOCK| normal use|
+|command|Keycode.COMMAND| advanced use|
+|control|Keycode.CONTROL| advanced use|
+|gui|Keycode.GUI| advanced use|
+|left alt|Keycode.LEFT_ALT| normal use|
+|left control|Keycode.LEFT_CONTROL| normal use|
+|left gui|Keycode.LEFT_GUI| advanced use|
+|left shift|Keycode.LEFT_SHIFT| normal use|
+|right alt|Keycode.RIGHT_ALT| normal use|
+|right control|Keycode.RIGHT_CONTROL| normal use|
+|right gui|Keycode.RIGHT_GUI| advanced use|
+|right shift|Keycode.RIGHT_SHIFT| normal use|
+|shift|Keycode.SHIFT| normal use|
+
+# Navigation
 
 # The Weird stuff:
 
