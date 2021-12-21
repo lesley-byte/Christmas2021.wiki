@@ -89,7 +89,7 @@ Here is a dictionary of keypresses to use:
 
 |key|code|comments|
 |---|----|--------|
-|alt|Keycode.ALT|
+|alt|Keycode.ALT| normal use|
 |caps lock|Keycode.CAPS_LOCK| normal use|
 |command|Keycode.COMMAND| advanced use|
 |control|Keycode.CONTROL| advanced use|
@@ -104,7 +104,32 @@ Here is a dictionary of keypresses to use:
 |right shift|Keycode.RIGHT_SHIFT| normal use|
 |shift|Keycode.SHIFT| normal use|
 
-# Navigation
+# Navigation:
+
+|key|code|
+|---|----|
+|backspace|Keycode.BACKSPACE|
+|delete/forward delete|Keycode.DELETE|
+|down arrow|Keycode.DOWN_ARROW|
+|end|Keycode.END|
+|enter|Keycode.ENTER|
+|escape|Keycode.ESCAPE|
+|home|Keycode.HOME|
+|insert|Keycode.INSERT|
+|left arrow|Keycode.LEFT_ARROW|
+|page down|Keycode.PAGE_DOWN|
+|page up|Keycode.PAGE_UP|
+|pause/break|Keycode.PAUSE|
+|power|Keycode.POWER|
+|print screen|Keycode.PRINT_SCREEN|
+|return|Keycode.RETURN|
+|right arrow|Keycode.RIGHT_ARROW|
+|scroll lock|Keycode.SCROLL_LOCK|
+|space|Keycode.SPACE|
+|spacebar|Keycode.SPACEBAR|
+|tab|Keycode.TAB|
+|up arrow|Keycode.UP_ARROW|
+|windows|Keycode.WINDOWS|
 
 # The Weird stuff:
 
