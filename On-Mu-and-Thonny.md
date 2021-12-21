@@ -1,3 +1,6 @@
-Mu and Thonny the two most commonly used IDEs used with CircuitPython.
+Mu and Thonny the two *most commonly used* IDEs used with CircuitPython.
 
 An IDE is an integrated development environment (IDE) is a software application that provides comprehensive facilities to computer programmers for software development. An IDE normally consists of at least a source code editor, build automation tools and a debugger. (see Wikipedia: https://en.wikipedia.org/wiki/Integrated_development_environment)
+
+# For this project, Mu is probably the best option.  
+(Thonny often throws an edit when running the Adafruit_Hid module.)
