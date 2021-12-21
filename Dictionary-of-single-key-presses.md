@@ -68,7 +68,8 @@ Here is a dictionary of keypresses to use:
 |F11| Keycode.F11| |F23| Keycode.F23|
 |F12| Keycode.F12| |F24| Keycode.F24|
 
-# MISC CHARACTERS (punctuation, math operands, symbols):
+# MISC CHARACTERS 
+(punctuation, math operands, symbols):
 
 |key|code|
 |---|----|
@@ -85,7 +86,8 @@ Here is a dictionary of keypresses to use:
 |right bracket|Keycode.RIGHT_BRACKET|
 |semicolon|Keycode.SEMICOLON|
 
-# Modifier keys (Advanced use keys may not work with the code at this time. However, these do exist.)
+# Modifier keys 
+(Advanced use keys may not work with the code at this time. However, these do exist.)
 
 |key|code|comments|
 |---|----|--------|
