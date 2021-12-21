@@ -85,7 +85,7 @@ Here is a dictionary of keypresses to use:
 |right bracket|Keycode.RIGHT_BRACKET|
 |semicolon|Keycode.SEMICOLON|
 
-# Modifier keys
+# Modifier keys (Advanced use keys may not work with the code at this time. However, these do exist.)
 
 |key|code|comments|
 |---|----|--------|
