@@ -7,13 +7,13 @@
     * Hit 'Save' and see what shows at the bottom in the CircuitPython REPL box.
 
 ![image](https://user-images.githubusercontent.com/60296103/147365779-817b0b7f-9e1d-482f-97f8-8ecc9e1cbdc5.png)
-Above picture is an example of a formatting error.  Do you see it?  
+Above picture is an example of a formatting/syntax error.  Do you see it?  
  * the repl tells you to look at line 22
  * the red highlight at line 22
  * ```` key_output1 = "email@email.com ````  should be ```` key_output1 = "email@email.com" ````
 
 ![image](https://user-images.githubusercontent.com/60296103/147366026-e008a0fb-47cc-4206-86f2-e659e1abf2fb.png)
-Above picture is another example of a formatting error. Do you see it?
+Above picture is another example of a formatting/syntax error. Do you see it?
 * the repl tells you its in line 31... but actually its not
 * there is no highlight
 * answer:
@@ -38,7 +38,7 @@ John has been notified and this matter will be resolved quickly.
 *its missing the second set of triple quotes*
 
 ![image](https://user-images.githubusercontent.com/60296103/147366371-d6d596c9-acf3-46c5-84ba-0394ae06745f.png)
-The above error is really tricky. Do you see it?
+The above error is really tricky. Its a name error. Do you see it?
 
 * The repl mentions line 22 but also that 'keycode' is not defined.
 * Answer:  ```` keycode ```` should be ```` Keycode ````
