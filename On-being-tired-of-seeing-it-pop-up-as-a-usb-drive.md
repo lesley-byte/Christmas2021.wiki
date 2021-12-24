@@ -1,6 +1,9 @@
 # Yes...You can get rid of the usb drive...
 
-## This is a more advanced feature.  
+## This requires that you remember what you did to get rid of the usb...which button or pin is supposed to be held down and so forth.
+
+*if you forget then you may be stuck nuking it and starting over* 
+
 * You would end up creating a file called ```` boot.py ````
 * And filling it with something like:
 ````
