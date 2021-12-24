@@ -1,6 +1,7 @@
 # On Notible variables
 
-## key_output1 through key_output10
+## Variables that you will change
+### key_output1 through key_output10
 
 In section 2 of code.py you may see some variables that look like:
 key_output1 = "Hello World \n"
@@ -22,7 +23,7 @@ While it is possible to change the name of the variables, it will be easier if y
 |key_output9|GP12|board.GP12|8|2|
 |key_output10|GP14|board.GP14|9|2|
 
-# Variables that you won't need to change
+## Variables that you won't need to change
 * Some variables should only be messed with if you know what you are doing.  
 
 |Variable|What it does|How many times its mentioned in code.py|
