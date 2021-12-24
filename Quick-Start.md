@@ -4,7 +4,7 @@
 * A Usb drive will pop up. (advanced users can get rid of the pop up drive)
 * Open the file "code.py" using either an editor like Mu or a plain text notepad program(DO NOT USE MICROSOFT WORD...IT ADDS FORMATTING)
 * Scroll down to the second section.
-* Change the meaning of the variables
+* Change the meaning of the variables https://github.com/lesley-byte/Christmas2021/wiki/On-Notable-Variables
 * Save
 * Open a something you want to type into
 * Press button.
