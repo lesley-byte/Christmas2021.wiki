@@ -31,18 +31,18 @@ While it is possible to change the name of the variables, it will be easier if y
 
 |Variable|What we are using it to do|How many times its mentioned in code.py|
 |---------|-----------|---------------------------------------|
-|led|sets the address of the led on the pico|1|
-|led.direction|sets the led as output|1|
-|led.value|sets the led on or off|1|
-|keyboard|sets this up as a keyboard|1|
-|keyboard_layout|sets it up with US key options|1|
+|led|lets us set the address of the led on the pico|1|
+|led.direction|lets us set the led as output or input|1|
+|led.value|lets us set the led on or off|1|
+|keyboard|lets us set this up as a keyboard|1|
+|keyboard_layout|lets us set it up with US key options|1|
 |pins|Names the pico pins that are attached to the buttons|1|
 |buttons|an ordered list that will be used to make it easier to deal with the pico pins|1|
 |buttons[i]|defines the buttons as pins|1|
-|buttons[i].direction|sets the buttons as input|1|
-|buttons[1].pull|sets the resistors inside to pull up|1|
+|buttons[i].direction|lets us set the buttons as input or output|1|
+|buttons[1].pull|lets us set the resistors inside to pull up or pull down|1|
 |button_state|tells the pico if buttons are pressed or not|many|
-|key_output|tells the pico which one of the keyoutputs to press|many|
+|key_output|lets us tell the pico which one of the keyoutputs to press|many|
 |buttons[button].value|the value coming off the particular GP pin|2 ish|
 |buttons_state[button]|part of the debouncing|few times|
 |pins[button]|which GP pin is being released|few times|
