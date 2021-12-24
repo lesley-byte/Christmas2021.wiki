@@ -25,6 +25,7 @@ While it is possible to change the name of the variables, it will be easier if y
 
 ### You will need to follow some simple formatting rules when changing the above variables:
 - Simple sentences [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatting-whole-sentences)
+- Longer Paragraphs or communications [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatted-Passages)
 
 
 ## Variables that you won't need to change
