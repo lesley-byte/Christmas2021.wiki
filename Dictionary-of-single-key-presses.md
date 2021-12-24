@@ -4,7 +4,7 @@ Sometimes it's important to press a single specific key.  For example the tab bu
 key_output2 = Keycode.TAB
 
 ````
-The above code would make button number 2 into a tab over button.  Thats all it would do.  There are many keys that you can do this with.
+The above code would make button number 2 into a tab over button.  Thats all it would do.  There are many keys that you can do this with. See the guide on variables to learn which ones you can change without feeling anxiety. [variables](https://github.com/lesley-byte/Christmas2021/wiki/On-Notable-Variables)
 
 *note: 'keycode' isn't the same as 'Keycode'*
 
