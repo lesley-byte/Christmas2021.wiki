@@ -8,6 +8,10 @@ key_output1 = "Hello World \n"
 
 While it is possible to change the name of the variables, it will be easier if you leave the ```` key_output1 = ````  part alone and just change the part that is on the other side of the = symbol.
 
+### You will need to follow some simple formatting rules when changing the key_output1 through key_output10 variables:
+- Simple sentences [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatting-whole-sentences)
+- Longer Paragraphs or communications [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatted-Passages)
+
 * The variables that determine what each keypress will type out:
 
 |Variable That you will change|FYI: RPi Pico Pins|FYI: RPi addresses|FYI:"buttons" label|FYI: number of times variable used in code.py|
@@ -22,10 +26,6 @@ While it is possible to change the name of the variables, it will be easier if y
 |key_output8|GP10|board.GP10|7|2|
 |key_output9|GP12|board.GP12|8|2|
 |key_output10|GP14|board.GP14|9|2|
-
-### You will need to follow some simple formatting rules when changing the above variables:
-- Simple sentences [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatting-whole-sentences)
-- Longer Paragraphs or communications [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatted-Passages)
 
 
 ## Variables that you won't need to change
