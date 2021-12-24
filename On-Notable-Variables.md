@@ -10,7 +10,7 @@ While it is possible to change the name of the variables, it will be easier if y
 
 * The variables that determine what each keypress will type out:
 
-|Variable|RPi Pico Pins|RPi addresses|"buttons" label| number of times variable used in code.py|
+|Variable That you will change|FYI:RPi Pico Pins|FYI:RPi addresses|FYI:"buttons" label|FYI:number of times variable used in code.py|
 |--------|-----------------------|------------------------|-------------------|-------|
 |key_output1|GP0|board.GP0|0|3|
 |key_output2|GP1|board.GP1|1|2|
