@@ -1,4 +1,10 @@
-Sometimes it's important to press a single specific key.  For example the tab button, you can't just type the word 'tab' and get that key press.  
+Sometimes it's important to press a single specific key.  For example the tab button, you can't just type the word 'tab' and get that key press you would change the variable associated with one of the keys to read like this:
+
+````
+key_output2 = Keycode.TAB
+
+````
+The above code would make button number 2 into a tab over button.  Thats all it would do.  There are many keys that you can do this with.
 
 *note: 'keycode' isn't the same as 'Keycode'*
 
