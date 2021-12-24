@@ -1,4 +1,4 @@
-1. " I updated the code.py file and then it stopped working"
+# 1. " I updated the code.py file and then it stopped working"
 
     * Open code.py in Mu
     * Check to code.py for any red highlighted lines
@@ -42,3 +42,8 @@ The above error is really tricky. Its a name error. Do you see it?
 
 * The repl mentions line 22 but also that 'keycode' is not defined.
 * Answer:  ```` keycode ```` should be ```` Keycode ````
+
+# 2. It just shows as a usb drive and I somehow deleted everything
+    - Time to reflash it.  You may have lost some code but you can repair it and start over.
+# 3. It doesn't show as a usb drive
+    - Time to reflash it.  You may have lost some code but you can repair it and start over.
