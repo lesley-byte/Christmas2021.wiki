@@ -29,7 +29,7 @@ While it is possible to change the name of the variables, it will be easier if y
 ## Variables that you won't need to change
 * Some variables should only be messed with if you know what you are doing.  
 
-|Variable|What it does|How many times its mentioned in code.py|
+|Variable|What we are using it to do|How many times its mentioned in code.py|
 |---------|-----------|---------------------------------------|
 |led|sets the address of the led on the pico|1|
 |led.direction|sets the led as output|1|
