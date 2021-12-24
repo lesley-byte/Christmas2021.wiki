@@ -1,6 +1,12 @@
 # On Notible variables
 
 ## key_output1 through key_output10
+
+In section 2 of code.py you may see some variables that look like:
+key_output1 = "Hello World \n"
+
+While it is possible to change the name of the variables, it will be easier if you leave the ```` key_output = ````  part alone and just change the part that is on the other side of the = symbol.
+
 * The variables that determine what each keypress will type out:
 
 |Variable|Associated RPi Pico Pins|Associated RPi addresses|labeled under "buttons"|
