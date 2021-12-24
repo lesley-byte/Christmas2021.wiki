@@ -12,7 +12,7 @@ import board, digitalio
 button = digitalio.DigitalInOut(board.GP14)
 button.pull = digitalio.Pull.UP
 
-# Disable devices only if MOSI pin is HIGH.
+# Disable devices only if GP14 is low...
 if button.value:
     storage.disable_usb_drive()
     usb_cdc.disable()
