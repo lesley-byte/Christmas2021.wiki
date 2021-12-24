@@ -17,6 +17,7 @@ if button.value:
     storage.disable_usb_drive()
     usb_cdc.disable()
 ````
+* and then saving it under the main CIRCUITPY drive
 
-
+see youtube video for indepth explaination:
 [John Park Vid](https://www.youtube.com/watch?v=d4Iitpnth5s&list=PLjF7R1fz_OOWFqZfqW9jlvQSIUmwn9lWr&index=8)
