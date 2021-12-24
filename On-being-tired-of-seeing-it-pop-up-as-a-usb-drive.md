@@ -1,0 +1,3 @@
+# Yes...You can get rid of the usb drive...
+
+[John Park Vid](https://www.youtube.com/watch?v=d4Iitpnth5s&list=PLjF7R1fz_OOWFqZfqW9jlvQSIUmwn9lWr&index=8)
