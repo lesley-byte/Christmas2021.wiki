@@ -36,3 +36,9 @@ John has been notified and this matter will be resolved quickly.
 """   
 ````  
 *its missing the second set of triple quotes*
+
+![image](https://user-images.githubusercontent.com/60296103/147366371-d6d596c9-acf3-46c5-84ba-0394ae06745f.png)
+The above error is really tricky. Do you see it?
+
+* The repl mentions line 22 but also that 'keycode' is not defined.
+* Answer:  ```` keycode ```` should be ```` Keycode ````
