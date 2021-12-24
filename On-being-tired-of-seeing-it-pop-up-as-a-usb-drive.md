@@ -10,7 +10,7 @@ import board, digitalio
 # in this example, the button is wired to connect D@ to +V when pushed
 
 button = digitalio.DigitalInOut(board.MOSI)
-button.pull = digitalio.Pull.Down
+button.pull = digitalio.Pull.UP
 
 # Disable devices only if MOSI pin is HIGH.
 if button.value:
