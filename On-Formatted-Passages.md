@@ -1,6 +1,6 @@
 This is for formatted passages.
 
-* You can create passage and keep the formatting by using triple quotes at the beginning and after the end of the passage.
+* You can create a passage and keep the formatting by using triple quotes at the beginning and after the end of the passage.
 
 Example:
 
