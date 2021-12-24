@@ -44,10 +44,10 @@ The above error is really tricky. Its a name error. Do you see it?
 * Answer:  ```` keycode ```` should be ```` Keycode ````
 
 # 2. It just shows as a usb drive and I somehow deleted everything
-    - Time to reflash it.  You may have lost some code but you can repair it and start over.
+    * Time to reflash it.  You may have lost some code but you can repair it and start over.
 # 3. It doesn't show as a usb drive
-    - Time to reflash it.  You may have lost some code but you can repair it and start over.
+    * Time to reflash it.  You may have lost some code but you can repair it and start over.
 # 4. "I completely messed up code.py and I'm frustrated"
-    - Call me
-    - Or just replace the contents of your code.py file with the contents of the code.py file 
+    * Call me
+    * Or just replace the contents of your code.py file with the contents of the code.py file 
 in the main folder of this github and start again
