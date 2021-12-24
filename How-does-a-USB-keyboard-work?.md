@@ -1,3 +1,9 @@
-See this youtube video!
+Watch Ben Eater's YouTube video called "How does a USB keyboard work?" for an indepth explaination
 
-* [Link for Ben Eater Video](https://www.bing.com/videos/search?view=detail&mid=2D58ED48A9AA53C0444B2D58ED48A9AA53C0444B&q=how does a usb keyboard work&shtp=GetUrl&shid=08f8114e-cec3-47ec-8d8d-46eef9d60a18&shtk=SG93IGRvZXMgYSBVU0Iga2V5Ym9hcmQgd29yaz8%3D&shdk=VGhlIFVTQiAyLjAgc3BlYzogaHR0cHM6Ly9lYXRlci5uZXQvZG93bmxvYWRzL3VzYl8yMC5wZGYgU3VwcG9ydCB0aGVzZSB2aWRlb3Mgb24gUGF0cmVvbjogaHR0cHM6Ly93d3cucGF0cmVvbi5jb20vYmVuZWF0ZXIgb3IgaHR0cHM6Ly9lYXRlci5uZXQvc3VwcG9ydCBmb3Igb3RoZXIgd2F5cyB0byBzdXBwb3J0LiAwOjAwIEludHJvIDA6NTAgVVNCIGVsZWN0cmljYWwgaW50ZXJmYWNlIDQ6NDMgSG93IFVTQiBlbmNvZGVzIGJpdHMgYW5kIHBhY2tldHMgMjM6NDEgVVNCIHBhY2tldCBjb250ZW50cyAyOToyNiBVU0IgdnMuIFBTLzIgLS0tLS0tLS0tLS0tLS0tLS0tIFNvY2lhbCBtZWRpYTogV2Vic2l0ZSAuLi4%3D&shhk=OYEC%2BnjzZoVjVSjQ7IQyywzUEkfwNgDCice1RZA%2BMj8%3D&form=VDSHOT&shth=OVP.4n5MkKCp6PjV2RB3b2S_9AHgFo)
+* With USB all communication is initiated by the computer.
+* Basically, there is a bit of back and forth.
+* There is a 6 key at one time limit with some exceptions.
+* For instance, holding QWA at the same time may also throw an error and not register.
+* Takes close to 200 bits to send a key press
+* Keys cannot just be pressed all at the same time.
+* A delay has to be built in for more complex sequences.
