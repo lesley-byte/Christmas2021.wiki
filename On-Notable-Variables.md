@@ -36,7 +36,7 @@ While it is possible to change the name of the variables, it will be easier if y
 |buttons|an ordered list that will be used to make it easier to deal with the pico pins|1|
 |buttons[i]|defines the buttons as pins|1|
 |buttons[i].direction|sets the buttons as input|1|
-|buttons[1].pull|sets the resistors inside to pull up|
+|buttons[1].pull|sets the resistors inside to pull up|1|
 |button_state|tells the pico if buttons are pressed or not|many|
 |key_output|tells the pico which one of the keyoutputs to press|many|
 |buttons[button].value|the value coming off the particular GP pin|2 ish|
