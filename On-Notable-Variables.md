@@ -13,6 +13,7 @@ While it is possible to change the name of the variables, it will be easier if y
 - Longer Paragraphs or communications [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatted-Passages)
 - Single keypresses [Link](https://github.com/lesley-byte/Christmas2021/wiki/Dictionary-of-single-key-presses)
 - Simple keypress combos [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatting-Simple-Key-Press-Combos)
+- More complex keypress combos for doing things like filling out online forms. [Link](https://github.com/lesley-byte/Christmas2021/wiki/On-Formatting-Complex-Multiple-Key-Presses)
 
 * The variables that determine what each keypress will type out:
 
