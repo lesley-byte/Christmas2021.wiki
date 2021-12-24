@@ -1,4 +1,4 @@
-# Yes...You can get rid of the usb drive...
+# Yes...You can get rid of the usb drive... as far as I know...but I've never tried it with a pico and you would have to figure that out for yourself.
 
 ## This is a more advanced feature.  
 * You would end up creating a file called ```` boot.py ````
@@ -7,7 +7,7 @@
 import storage, usb_cdc
 import board, digitalio
 
-# in this example, the button is wired to connect D@ to +V when pushed
+# in this example, the button is wired to connect D@ to +V when pushed...note this is NOT for the pico.  the pico doesn't have a MOSI address
 
 button = digitalio.DigitalInOut(board.MOSI)
 button.pull = digitalio.Pull.UP
