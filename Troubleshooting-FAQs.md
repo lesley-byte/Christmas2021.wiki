@@ -12,3 +12,21 @@ Above picture is an example of a formatting error.  Do you see it?
  * the red highlight at line 22
  * ```` key_output1 = "email@email.com ````  should be ```` key_output1 = "email@email.com" ````
 
+![image](https://user-images.githubusercontent.com/60296103/147366026-e008a0fb-47cc-4206-86f2-e659e1abf2fb.png)
+Above picture is another example of a formatting error. Do you see it?
+* the repl tells you its in line 31... but actually its not
+* there is no highlight
+* answer:
+    ```` key_output2 = """
+Dear ,
+It has come to my attention that you are in need of additional suppies for the confrence room.
+John has been notified and this matter will be resolved quickly.
+- Your Name  ````
+should really be:
+````
+key_output2 = """
+Dear ,
+It has come to my attention that you are in need of additional suppies for the confrence room.
+John has been notified and this matter will be resolved quickly.
+- Your Name
+"""   ````  *its missing the second set of triple quotes*
