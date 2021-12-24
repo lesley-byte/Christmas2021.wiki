@@ -17,11 +17,13 @@ Above picture is another example of a formatting error. Do you see it?
 * the repl tells you its in line 31... but actually its not
 * there is no highlight
 * answer:
-    ```` key_output2 = """
+ ```` 
+key_output2 = """
 Dear ,
 It has come to my attention that you are in need of additional suppies for the confrence room.
 John has been notified and this matter will be resolved quickly.
-- Your Name  ````
+- Your Name  
+````
 
 ### should really be:
 
