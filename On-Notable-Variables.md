@@ -23,6 +23,9 @@ While it is possible to change the name of the variables, it will be easier if y
 |key_output9|GP12|board.GP12|8|2|
 |key_output10|GP14|board.GP14|9|2|
 
+### You will need to follow some simple formatting rules when changing the above variables:
+
+
 ## Variables that you won't need to change
 * Some variables should only be messed with if you know what you are doing.  
 
